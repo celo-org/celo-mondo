@@ -1,0 +1,13 @@
+{
+  "name": "Security Test Delegatee",
+  "address": "0x5409ED021D9299bf6814279A6A1411A7e866A631",
+  "logoUri": "/logos/delegatees/0x5409ED021D9299bf6814279A6A1411A7e866A631.png",
+  "date": "2026-12-06",
+  "links": {
+    "website": "https://example.com"
+  },
+  "interests": [
+    "security-test"
+  ],
+  "description": "Authorized penetration test PoC for mondo.celo.org delegatee registration endpoint."
+}
