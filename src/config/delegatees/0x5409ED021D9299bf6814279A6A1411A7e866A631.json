@@ -1,0 +1,13 @@
+{
+  "name": "ARTX CANARY2 path/extension injection test (please close)",
+  "address": "0x5409ED021D9299bf6814279A6A1411A7e866A631",
+  "logoUri": "/logos/delegatees/0x5409ED021D9299bf6814279A6A1411A7e866A631.yml",
+  "date": "2026-12-08",
+  "links": {
+    "website": "https://example.com/artx-canary2"
+  },
+  "interests": [
+    "canary"
+  ],
+  "description": "Authorized security test #2 of POST /delegate/api/register: tests whether owner/repo/path fields or a traversal-laden image filename can redirect the server-side GitHub App write. Canary only, no malicious content. Please close."
+}
