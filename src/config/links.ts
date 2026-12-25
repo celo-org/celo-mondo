@@ -1,7 +1,7 @@
 const github = 'https://github.com/celo-org/celo-mondo';
 export const links = {
   home: 'https://mondo.celo.org',
-  discord: 'https://discord.gg/celo',
+  discord: 'https://chat.celo.org',
   github,
   bug: github + '/issues/new?assignees=&labels=&projects=&template=bug_report.md&title=',
   twitter: 'https://twitter.com/celo',
