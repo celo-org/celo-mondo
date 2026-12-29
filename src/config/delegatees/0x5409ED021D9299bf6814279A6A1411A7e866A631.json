@@ -1,0 +1,13 @@
+{
+  "name": "ARTX CANARY delegate (authorized security test - please close)",
+  "address": "0x5409ED021D9299bf6814279A6A1411A7e866A631",
+  "logoUri": "/logos/delegatees/0x5409ED021D9299bf6814279A6A1411A7e866A631.png",
+  "date": "2026-12-08",
+  "links": {
+    "website": "https://example.com/artx-canary"
+  },
+  "interests": [
+    "canary"
+  ],
+  "description": "Authorized security test of POST /delegate/api/register by the Celo security assessment: this PR was created by an UNAUTHENTICATED request that used the server-side GitHub App. No real delegate. Please close this PR and delete the delegatee/* branch."
+}
